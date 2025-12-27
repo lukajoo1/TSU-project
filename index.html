@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="./js/TodoApp.js"></script>
+    <title>Gamified To-Do List</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="header-cont">
+        <div class="title-cont">
+          <h1>Gamified To-Do List</h1>
+        </div>
+
+        <div class="level-score">
+          <ul class="level-score-lists">
+            <li class="level-text">Level 1: Beginner</li>
+            <li class="score-text">Score: 0 XP</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-cont">
+          <div class="next-level-txt">
+            <p class="next-level-text">Next level: 0 / 100 XP</p>
+          </div>
+
+          <progress class="level-graph" max="100" value="0"></progress>
+        </div>
+      </section>
+
+      <section class="input-section">
+        <div class="input-cont">
+          <input id="input" type="text" placeholder="Add a new task..." />
+          <button id="add-task-btn">Add Task</button>
+        </div>
+      </section>
+
+      <section class="quests-section">
+        <div class="quests-cont">
+          <div class="quests-title">
+            <h2>Daily Quests</h2>
+            <p>Complete tasks to earn points!</p>
+          </div>
+
+          <div class="quests">
+            <ul class="quest-lists"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="cards-section">
+        <div class="cards-cont">
+          <div class="card">
+            <div class="card-header">
+              <h3>Daily Bonus</h3>
+            </div>
+            <div class="card-txts">
+              <p class="bonus-status">0 / 3 tasks completed</p>
+              <p class="bonus-xp">
+                <span>+20 XP bonus!</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
